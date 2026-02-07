@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Registration Form</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: 'Segoe UI', sans-serif;
+            background: #5e97d3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            width: 420px;
+            background: #dab8e8;
+            padding: 28px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 6px;
+            color: #127de8;
+        }
+
+        p {
+            text-align: center;
+            color: #3c4b69;
+            font-size: 14px;
+            margin-bottom: 22px;
+        }
+
+        label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #374151;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0 14px 0;
+            border-radius: 6px;
+            border: 1px solid #d1d5db;
+            background-color: #ffffff;
+            font-size: 14px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #64748b;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(100,116,139,0.15);
+        }
+
+        .row {
+            display: flex;
+            gap: 12px;
+        }
+
+        .row div {
+            flex: 1;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #475569;
+            border: none;
+            color: #ffffff;
+            font-size: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #334155;
+        }
+
+        .footer-text {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 16px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Create Account</h2>
+    <p>Fill in your details to get started</p>
+
+    <form>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <div class="row">
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+            </div>
+            <div>
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone">
+            </div>
+        </div>
+
+        <div class="row">
+            <div>
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob">
+            </div>
+            <div>
+                <label for="gender">Gender</label>
+                <select id="gender">
+                    <option value="">Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+        </div>
+
+        <label for="address">Address</label>
+        <textarea id="address" rows="3"></textarea>
+
+        <div class="row">
+            <div>
+                <label for="city">City</label>
+                <input type="text" id="city">
+            </div>
+            <div>
+                <label for="country">Country</label>
+                <input type="text" id="country">
+            </div>
+        </div>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+
+        <label for="confirm">Confirm Password</label>
+        <input type="password" id="confirm" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <div class="footer-text">
+        By continuing, you agree to our terms & privacy policy
+    </div>
+</div>
+
+</body>
+</html>
